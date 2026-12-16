@@ -330,7 +330,7 @@ export function listWorkflows(index: GraphIndex | null, limit: number = 20, offs
         workflows: page,
         total: all.length,
         showing: `${offset + 1}-${offset + page.length} of ${all.length}`,
-        hint: page.length < all.length
+        hint: offset + page.length < all.length
             ? `Use search_graph("keywords") to find specific workflows, or list_workflows with offset=${offset + limit} for more.`
             : undefined,
     };
